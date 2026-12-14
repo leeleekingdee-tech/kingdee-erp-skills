@@ -1,0 +1,5 @@
+{
+  "required": ["code", "name", "unit"],
+  "unique": ["code"],
+  "trim_check": ["code", "name", "unit"]
+}
